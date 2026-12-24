@@ -1,5 +1,7 @@
 # Puget Sound Ferry Tracker
 
+https://github.com/user-attachments/assets/a9d396af-ccd2-4807-8002-7eb260fa7a30
+
 A ferry tracker for your iPhone, built with Scriptable.
 
 I made this to make it easier to keep an eye on ferry activity around Puget Sound without constantly checking the WSDOT website. It uses live WSDOT ferry data and displays vessel information on a custom map right on your iPhone Home Screen.
